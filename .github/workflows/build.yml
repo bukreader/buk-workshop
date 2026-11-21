@@ -53,7 +53,7 @@ jobs:
               big.putalpha(m)
               big.resize((sz, sz), Image.LANCZOS).save(p + '/ic_launcher_round.png')
               fs = sz * 108 // 48
-              art = im.resize((int(fs * 0.62),) * 2, Image.LANCZOS)
+              art = im.resize((int(fs * 0.72),) * 2, Image.LANCZOS)
               f = Image.new('RGBA', (fs, fs), (0, 0, 0, 0))
               o = (fs - art.width) // 2
               f.paste(art, (o, o))
